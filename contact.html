@@ -1,0 +1,1232 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>شروع همکاری و راه‌های ارتباطی — Parsik AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body style="margin:0;padding:0;background:#F3F7FD;">
+
+<!-- =========================================================
+     START: BLOCKSY CUSTOM HTML BLOCK — صفحه شروع همکاری و راه‌های ارتباطی Parsik AI
+     این بخش را مستقیم داخل بلوک Custom HTML قالب Blocksy قرار دهید.
+     ========================================================= -->
+<style>
+  .parsik-contact {
+    --pk-ink: #0F172A;
+    --pk-ink-soft: #334155;
+    --pk-muted: #5B6B82;
+    --pk-accent: #1D4ED8;
+    --pk-accent-soft: #E8F0FE;
+    --pk-teal: #0F766E;
+    --pk-teal-soft: #E6F6F4;
+    --pk-violet: #6D28D9;
+    --pk-violet-soft: #F3E8FF;
+    --pk-specular: rgba(255, 255, 255, 0.96);
+    --pk-shadow-card:
+      0 1px 2px rgba(15, 23, 42, 0.04),
+      0 12px 28px -10px rgba(15, 23, 42, 0.09),
+      0 24px 48px -22px rgba(29, 78, 216, 0.09);
+    --pk-shadow-lift:
+      0 2px 6px rgba(15, 23, 42, 0.06),
+      0 22px 42px -14px rgba(15, 23, 42, 0.14),
+      0 32px 60px -24px rgba(29, 78, 216, 0.16);
+    --pk-shadow-inset:
+      inset 0 2px 5px rgba(15, 23, 42, 0.06),
+      inset 0 -1px 0 rgba(255, 255, 255, 0.85);
+    --pk-radius-lg: 24px;
+    --pk-radius-md: 16px;
+    --pk-font-fa: 'Vazirmatn', system-ui, -apple-system, sans-serif;
+    --pk-font-en: 'Plus Jakarta Sans', 'Vazirmatn', sans-serif;
+
+    position: relative;
+    isolation: isolate;
+    font-family: var(--pk-font-fa);
+    color: var(--pk-ink);
+    background: transparent;
+    line-height: 1.85;
+    direction: rtl;
+    text-align: right;
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 100vh;
+    padding-top: 86px;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .parsik-contact *,
+  .parsik-contact *::before,
+  .parsik-contact *::after {
+    box-sizing: border-box;
+  }
+
+  .parsik-contact a {
+    text-decoration: none;
+  }
+
+  .parsik-contact button {
+    font-family: inherit;
+    cursor: pointer;
+  }
+
+  .parsik-contact :focus-visible {
+    outline: 3px solid rgba(29, 78, 216, 0.45);
+    outline-offset: 3px;
+  }
+
+  /* Animated Fixed Ambient Glass Backdrop */
+  .pk-fixed-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    overflow: hidden;
+    background: linear-gradient(160deg, #F4F8FF 0%, #EEF4FC 48%, #F3F2FE 100%);
+  }
+
+  .pk-fixed-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(37, 99, 235, 0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(37, 99, 235, 0.045) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: radial-gradient(ellipse 85% 75% at 50% 45%, #000 35%, transparent 100%);
+    -webkit-mask-image: radial-gradient(ellipse 85% 75% at 50% 45%, #000 35%, transparent 100%);
+  }
+
+  .pk-orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(58px);
+    opacity: 0.66;
+    will-change: transform;
+  }
+
+  .pk-orb-1 {
+    width: 460px;
+    height: 460px;
+    top: -90px;
+    left: -70px;
+    background: radial-gradient(circle, rgba(6, 182, 212, 0.48) 0%, rgba(37, 99, 235, 0.16) 55%, transparent 75%);
+    animation: pkOrbFloat1 15s ease-in-out infinite alternate;
+  }
+
+  .pk-orb-2 {
+    width: 500px;
+    height: 500px;
+    top: 22%;
+    right: -110px;
+    background: radial-gradient(circle, rgba(124, 58, 237, 0.40) 0%, rgba(37, 99, 235, 0.14) 55%, transparent 75%);
+    animation: pkOrbFloat2 18s ease-in-out infinite alternate;
+  }
+
+  .pk-orb-3 {
+    width: 440px;
+    height: 440px;
+    bottom: -100px;
+    left: 26%;
+    background: radial-gradient(circle, rgba(37, 99, 235, 0.38) 0%, rgba(20, 184, 166, 0.20) 55%, transparent 75%);
+    animation: pkOrbFloat3 16s ease-in-out infinite alternate;
+  }
+
+  @keyframes pkOrbFloat1 {
+    0%   { transform: translate3d(0, 0, 0) scale(1); }
+    50%  { transform: translate3d(90px, 65px, 0) scale(1.1); }
+    100% { transform: translate3d(40px, 120px, 0) scale(0.95); }
+  }
+
+  @keyframes pkOrbFloat2 {
+    0%   { transform: translate3d(0, 0, 0) scale(1); }
+    50%  { transform: translate3d(-110px, -55px, 0) scale(1.12); }
+    100% { transform: translate3d(-65px, 75px, 0) scale(0.94); }
+  }
+
+  @keyframes pkOrbFloat3 {
+    0%   { transform: translate3d(0, 0, 0) scale(1); }
+    50%  { transform: translate3d(-75px, -80px, 0) scale(1.08); }
+    100% { transform: translate3d(85px, -40px, 0) scale(0.96); }
+  }
+
+  .parsik-contact > main {
+    position: relative;
+    z-index: 2;
+  }
+
+  .pk-container {
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 32px;
+  }
+
+  /* Bulletproof Fixed-Sticky Top Header */
+  .parsik-contact > header.pk-topbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    padding: 14px 0;
+    transition: padding 0.22s ease;
+  }
+
+  .parsik-contact > header.pk-topbar.is-scrolled {
+    padding: 10px 0;
+  }
+
+  .pk-topbar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    background: rgba(255, 255, 255, 0.58);
+    backdrop-filter: blur(18px) saturate(160%);
+    -webkit-backdrop-filter: blur(18px) saturate(160%);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-top: 1.5px solid var(--pk-specular);
+    border-radius: 18px;
+    padding: 10px 20px;
+    box-shadow: 0 8px 24px -14px rgba(15, 23, 42, 0.12);
+    transition: background-color 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  }
+
+  .parsik-contact > header.pk-topbar.is-scrolled .pk-topbar-inner {
+    background: rgba(255, 255, 255, 0.82);
+    border-color: rgba(29, 78, 216, 0.15);
+    box-shadow:
+      0 14px 34px -12px rgba(15, 23, 42, 0.18),
+      0 2px 6px rgba(15, 23, 42, 0.05);
+  }
+
+  .pk-brand {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+  }
+
+  .pk-brand-logo {
+    height: 36px;
+    width: auto;
+    max-width: 190px;
+    display: block;
+    object-fit: contain;
+  }
+
+  .pk-nav {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .pk-nav-link {
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--pk-ink-soft);
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .pk-nav-link:hover,
+  .pk-nav-link.is-current {
+    background: rgba(29, 78, 216, 0.10);
+    color: var(--pk-accent);
+  }
+
+  /* Buttons */
+  .parsik-contact .pk-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 13px 24px;
+    border-radius: 14px;
+    border: 1px solid rgba(29, 78, 216, 0.22);
+    background: linear-gradient(180deg, #2563EB 0%, #1D4ED8 100%);
+    color: #FFFFFF;
+    font-size: 0.94rem;
+    font-weight: 700;
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.35),
+      0 4px 0 #1E3A8A,
+      0 14px 26px -8px rgba(29, 78, 216, 0.42);
+    transition: transform 0.16s ease, box-shadow 0.16s ease;
+  }
+
+  .parsik-contact .pk-btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.4),
+      0 6px 0 #1E3A8A,
+      0 20px 32px -10px rgba(29, 78, 216, 0.48);
+  }
+
+  .parsik-contact .pk-btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 12px 20px;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    border-top: 1.5px solid var(--pk-specular);
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.88) 0%, rgba(244, 247, 252, 0.68) 100%);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    color: var(--pk-ink);
+    font-size: 0.92rem;
+    font-weight: 700;
+    box-shadow:
+      0 4px 0 rgba(212, 222, 238, 0.85),
+      0 10px 22px -10px rgba(15, 23, 42, 0.12);
+    transition: transform 0.16s ease, color 0.16s ease;
+  }
+
+  .parsik-contact .pk-btn-secondary:hover {
+    transform: translateY(-2px);
+    color: var(--pk-accent);
+  }
+
+  /* Page Hero & 2-Step Journey Strip */
+  .pk-hero {
+    padding: 36px 0 28px;
+  }
+
+  .pk-hero-title {
+    margin: 0 0 12px;
+    font-size: clamp(1.85rem, 3.2vw, 2.65rem);
+    font-weight: 900;
+    line-height: 1.32;
+    color: var(--pk-ink);
+  }
+
+  .pk-hero-sub {
+    margin: 0 0 26px;
+    font-size: 1.02rem;
+    color: var(--pk-muted);
+    max-width: 62ch;
+  }
+
+  .pk-steps-strip {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .pk-step-pill {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: linear-gradient(155deg, rgba(255, 255, 255, 0.64) 0%, rgba(255, 255, 255, 0.34) 100%);
+    backdrop-filter: blur(20px) saturate(175%);
+    -webkit-backdrop-filter: blur(20px) saturate(175%);
+    border: 1px solid rgba(255, 255, 255, 0.82);
+    border-top: 1.5px solid var(--pk-specular);
+    border-radius: 18px;
+    padding: 16px 20px;
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.9), var(--pk-shadow-card);
+    color: var(--pk-ink);
+    transition: transform 0.18s ease, border-color 0.18s ease;
+  }
+
+  .pk-step-pill:hover {
+    transform: translateY(-3px);
+    border-color: rgba(37, 99, 235, 0.35);
+  }
+
+  .pk-step-num {
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    font-weight: 900;
+    font-size: 1rem;
+    color: #FFFFFF;
+    background: linear-gradient(145deg, #2563EB 0%, #1D4ED8 100%);
+    box-shadow: 0 6px 14px -4px rgba(29, 78, 216, 0.42);
+    flex-shrink: 0;
+  }
+
+  .pk-step-num.teal {
+    background: linear-gradient(145deg, #0F766E 0%, #14B8A6 100%);
+    box-shadow: 0 6px 14px -4px rgba(15, 118, 110, 0.38);
+  }
+
+  .pk-step-pill strong {
+    display: block;
+    font-size: 0.98rem;
+    font-weight: 800;
+  }
+
+  .pk-step-pill > div > span {
+    font-size: 0.84rem;
+    color: var(--pk-muted);
+  }
+
+  /* Sections */
+  .pk-section {
+    padding: 36px 0;
+  }
+
+  .pk-section-head {
+    margin-bottom: 24px;
+    max-width: 66ch;
+  }
+
+  .pk-section-title {
+    margin: 0 0 8px;
+    font-size: clamp(1.45rem, 2.5vw, 1.95rem);
+    font-weight: 900;
+    color: var(--pk-ink);
+  }
+
+  .pk-section-sub {
+    margin: 0;
+    font-size: 0.96rem;
+    color: var(--pk-muted);
+  }
+
+  /* Consultation Cards Grid (Gmail & Telegram) */
+  .pk-consult-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-bottom: 24px;
+  }
+
+  .pk-glass-card {
+    background: linear-gradient(155deg, rgba(255, 255, 255, 0.66) 0%, rgba(255, 255, 255, 0.36) 100%);
+    backdrop-filter: blur(22px) saturate(180%);
+    -webkit-backdrop-filter: blur(22px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.82);
+    border-top: 1.5px solid var(--pk-specular);
+    border-radius: var(--pk-radius-lg);
+    padding: 28px 26px;
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.92), var(--pk-shadow-card);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  }
+
+  .pk-glass-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(37, 99, 235, 0.36);
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.96), var(--pk-shadow-lift);
+  }
+
+  .pk-channel-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+
+  .pk-channel-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 18px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(145deg, #FFFFFF 0%, #F1F5FF 100%);
+    border: 1px solid rgba(15, 23, 42, 0.06);
+    box-shadow:
+      inset 0 2px 2px rgba(255, 255, 255, 0.95),
+      0 10px 22px -8px rgba(15, 23, 42, 0.16);
+    flex-shrink: 0;
+  }
+
+  .pk-channel-badge {
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 4px 11px;
+    border-radius: 9px;
+    background: var(--pk-accent-soft);
+    color: var(--pk-accent);
+  }
+
+  .pk-channel-badge.gmail {
+    background: #FEE2E2;
+    color: #B91C1C;
+  }
+
+  .pk-channel-badge.tg {
+    background: #E0F2FE;
+    color: #0369A1;
+  }
+
+  .pk-glass-card h3 {
+    margin: 0 0 8px;
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: var(--pk-ink);
+  }
+
+  .pk-glass-card p {
+    margin: 0 0 18px;
+    font-size: 0.94rem;
+    color: var(--pk-muted);
+    flex-grow: 1;
+  }
+
+  .pk-handle-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    background: rgba(235, 240, 247, 0.68);
+    box-shadow: var(--pk-shadow-inset);
+    border-radius: 12px;
+    padding: 10px 14px;
+    margin-bottom: 18px;
+    direction: ltr;
+  }
+
+  .pk-handle-text {
+    font-family: var(--pk-font-en);
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--pk-ink);
+    word-break: break-all;
+  }
+
+  .pk-copy-mini {
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    background: rgba(255, 255, 255, 0.85);
+    color: var(--pk-accent);
+    border-radius: 8px;
+    padding: 5px 10px;
+    font-family: var(--pk-font-fa);
+    font-size: 0.78rem;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  .pk-card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  /* Quick Gmail Message Composer */
+  .pk-composer-card {
+    background: linear-gradient(155deg, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.34) 100%);
+    backdrop-filter: blur(22px) saturate(180%);
+    -webkit-backdrop-filter: blur(22px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.82);
+    border-top: 1.5px solid var(--pk-specular);
+    border-radius: var(--pk-radius-lg);
+    padding: 26px;
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.92), var(--pk-shadow-card);
+  }
+
+  .pk-composer-card h3 {
+    margin: 0 0 6px;
+    font-size: 1.08rem;
+    font-weight: 800;
+    color: var(--pk-ink);
+  }
+
+  .pk-composer-card > p {
+    margin: 0 0 16px;
+    font-size: 0.9rem;
+    color: var(--pk-muted);
+  }
+
+  .pk-topic-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+
+  .pk-topic-pill {
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    background: rgba(255, 255, 255, 0.78);
+    color: var(--pk-ink-soft);
+    border-radius: 10px;
+    padding: 7px 14px;
+    font-size: 0.84rem;
+    font-weight: 700;
+    transition: background 0.16s ease, color 0.16s ease;
+  }
+
+  .pk-topic-pill.is-active {
+    background: linear-gradient(180deg, #2563EB 0%, #1D4ED8 100%);
+    color: #FFFFFF;
+    border-color: rgba(29, 78, 216, 0.3);
+  }
+
+  .pk-textarea {
+    width: 100%;
+    min-height: 96px;
+    border-radius: 14px;
+    border: 1px solid rgba(15, 23, 42, 0.10);
+    background: rgba(255, 255, 255, 0.78);
+    padding: 12px 14px;
+    font-family: var(--pk-font-fa);
+    font-size: 0.94rem;
+    color: var(--pk-ink);
+    resize: vertical;
+    margin-bottom: 14px;
+  }
+
+  .pk-textarea:focus {
+    outline: none;
+    border-color: rgba(29, 78, 216, 0.48);
+    box-shadow: 0 0 0 4px rgba(29, 78, 216, 0.10);
+  }
+
+  /* Contracting Section (Karlancer & Parscoders with Escrow) */
+  .pk-escrow-banner {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: linear-gradient(135deg, rgba(230, 246, 244, 0.78) 0%, rgba(255, 255, 255, 0.62) 100%);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(15, 118, 110, 0.20);
+    border-radius: 18px;
+    padding: 16px 20px;
+    margin-bottom: 24px;
+    color: var(--pk-ink);
+  }
+
+  .pk-escrow-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 13px;
+    background: linear-gradient(145deg, #0F766E, #14B8A6);
+    color: #FFFFFF;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+  }
+
+  .pk-escrow-banner p {
+    margin: 0;
+    font-size: 0.94rem;
+    color: var(--pk-ink-soft);
+  }
+
+  .pk-contract-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .pk-platform-logo-box {
+    height: 64px;
+    padding: 10px 18px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid rgba(15, 23, 42, 0.06);
+    box-shadow: 0 8px 18px -10px rgba(15, 23, 42, 0.14);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .pk-platform-logo-box img {
+    max-height: 44px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+  }
+
+  .pk-instruction-box {
+    background: rgba(232, 240, 254, 0.68);
+    border: 1px solid rgba(29, 78, 216, 0.14);
+    border-radius: 12px;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--pk-ink);
+  }
+
+  /* Bottom Copy Bar */
+  .pk-cta-section {
+    padding: 20px 0 68px;
+  }
+
+  .pk-cta-box {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.64) 0%, rgba(232, 240, 254, 0.42) 100%);
+    backdrop-filter: blur(24px) saturate(185%);
+    -webkit-backdrop-filter: blur(24px) saturate(185%);
+    border: 1px solid rgba(255, 255, 255, 0.84);
+    border-top: 1.5px solid var(--pk-specular);
+    border-radius: 26px;
+    padding: 30px 32px;
+    box-shadow: var(--pk-shadow-lift);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  .pk-cta-box h2 {
+    margin: 0 0 6px;
+    font-size: 1.35rem;
+    font-weight: 900;
+    color: var(--pk-ink);
+  }
+
+  .pk-cta-box p {
+    margin: 0;
+    font-size: 0.94rem;
+    color: var(--pk-muted);
+    max-width: 56ch;
+  }
+
+  /* Toast */
+  .pk-toast {
+    position: fixed;
+    bottom: 24px;
+    left: 24px;
+    background: var(--pk-ink);
+    color: #FFFFFF;
+    padding: 12px 18px;
+    border-radius: 12px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    box-shadow: 0 16px 32px -10px rgba(15, 23, 42, 0.35);
+    opacity: 0;
+    transform: translateY(12px);
+    pointer-events: none;
+    transition: opacity 0.22s ease, transform 0.22s ease;
+    z-index: 9999;
+  }
+
+  .pk-toast.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @media (max-width: 900px) {
+    .pk-steps-strip,
+    .pk-consult-grid,
+    .pk-contract-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .pk-container {
+      padding: 0 18px;
+    }
+
+    .pk-topbar-inner {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .pk-glass-card,
+    .pk-composer-card,
+    .pk-cta-box {
+      padding: 22px 18px;
+    }
+  }
+
+
+  /* Mobile Hamburger Button & Frosted Glass Drawer */
+  .pk-menu-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    background: rgba(255, 255, 255, 0.85);
+    color: var(--pk-ink);
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+    padding: 0;
+    flex-shrink: 0;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+  }
+
+  .pk-menu-toggle span {
+    display: block;
+    width: 20px;
+    height: 2px;
+    border-radius: 2px;
+    background: currentColor;
+    transition: transform 0.22s ease, opacity 0.22s ease;
+  }
+
+  .pk-menu-toggle.is-open span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .pk-menu-toggle.is-open span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .pk-menu-toggle.is-open span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  @media (max-width: 720px) {
+    .pk-topbar-inner {
+      position: relative;
+      flex-direction: row !important;
+      align-items: center !important;
+      justify-content: space-between;
+      padding: 9px 14px;
+    }
+
+    .pk-brand-logo {
+      height: 30px;
+    }
+
+    .pk-menu-toggle {
+      display: inline-flex;
+    }
+
+    .pk-nav {
+      display: none;
+      position: absolute;
+      top: calc(100% + 10px);
+      left: 0;
+      right: 0;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 6px;
+      padding: 12px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(22px) saturate(180%);
+      -webkit-backdrop-filter: blur(22px) saturate(180%);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      box-shadow:
+        0 18px 40px -12px rgba(15, 23, 42, 0.22),
+        0 2px 6px rgba(15, 23, 42, 0.06);
+      z-index: 1001;
+    }
+
+    .pk-nav.is-open {
+      display: flex;
+    }
+
+    .pk-nav-link {
+      padding: 12px 16px;
+      border-radius: 12px;
+      font-size: 0.96rem;
+    }
+  }
+
+
+
+  /* Clean Persian Justify Alignment for Paragraph Body Copy */
+  .parsik-contact .pk-hero-sub,
+  .parsik-contact .pk-section-sub,
+  .parsik-contact .pk-glass-card p,
+  .parsik-contact .pk-composer-card > p,
+  .parsik-contact .pk-escrow-banner p,
+  .parsik-contact .pk-instruction-box {
+    text-align: justify;
+    text-justify: inter-word;
+    text-align-last: right;
+  }
+
+  /* Mobile Performance Optimization: lighter blur & static orbs on small screens */
+  @media (max-width: 720px) {
+    .pk-orb {
+      animation: none !important;
+      filter: blur(42px);
+      opacity: 0.5;
+    }
+    .pk-service-card,
+    .pk-about-panel,
+    .pk-skills-panel,
+    .pk-cta-box,
+    .pk-pf-card,
+    .pk-detail-card,
+    .pk-glass-card,
+    .pk-composer-card,
+    .pk-step-pill,
+    .pk-plane {
+      backdrop-filter: blur(10px) saturate(140%);
+      -webkit-backdrop-filter: blur(10px) saturate(140%);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .parsik-contact *,
+    .pk-orb {
+      transition: none !important;
+      animation: none !important;
+    }
+  }
+</style>
+
+<div class="parsik-contact" id="parsik-contact-root" dir="rtl">
+  <div class="pk-fixed-backdrop" aria-hidden="true">
+    <div class="pk-fixed-grid"></div>
+    <div class="pk-orb pk-orb-1"></div>
+    <div class="pk-orb pk-orb-2"></div>
+    <div class="pk-orb pk-orb-3"></div>
+  </div>
+
+  <!-- هدر چسبان متحرک هنگام اسکرول — یکسان با صفحه اصلی و نمونه‌کارها -->
+  <header class="pk-topbar">
+    <div class="pk-container">
+      <div class="pk-topbar-inner">
+        <a href="index.html" class="pk-brand" aria-label="Parsik AI">
+          <img src="assets/parsik-logo.png" alt="Parsik AI" class="pk-brand-logo" />
+        </a>
+        <button type="button" class="pk-menu-toggle" id="pkMenuToggle" aria-label="باز و بسته کردن منو" aria-expanded="false" aria-controls="pkMainNav">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="pk-nav" id="pkMainNav" aria-label="منوی اصلی">
+          <!-- در وردپرس آدرس هر صفحه را در href قرار دهید (مثلاً / و /portfolio و /contact) -->
+          <a href="index.html" class="pk-nav-link">صفحه اصلی</a>
+          <a href="portfolio.html" class="pk-nav-link">نمونه‌کارها</a>
+          <a href="#contact-top" class="pk-nav-link is-current">شروع همکاری</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="contact-top">
+    <section class="pk-hero">
+      <div class="pk-container">
+        <h1 class="pk-hero-title">شروع همکاری و راه‌های ارتباطی با Parsik AI</h1>
+        <p class="pk-hero-sub">ابتدا از طریق جیمیل یا تلگرام درباره جزئیات پروژه‌تان مشاوره بگیرید و سپس با خیال راحت، قرارداد آنلاین خود را با پرداخت امن در کارلنسر یا پارسکدرز ثبت کنید.</p>
+
+        <div class="pk-steps-strip">
+          <a href="#consultation" class="pk-step-pill">
+            <span class="pk-step-num">۱</span>
+            <div>
+              <strong>بخش مشاوره و پرسش اولیه</strong>
+              <span>ارسال پیام مستقیم به جیمیل یا تلگرام</span>
+            </div>
+          </a>
+          <a href="#contract" class="pk-step-pill">
+            <span class="pk-step-num teal">۲</span>
+            <div>
+              <strong>بخش اخذ قرارداد آنلاین (پرداخت امن)</strong>
+              <span>دعوت به همکاری در کارلنسر یا دعوت به پروژه در پارسکدرز</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- بخش ۱: مشاوره (جیمیل و تلگرام) -->
+    <section class="pk-section" id="consultation">
+      <div class="pk-container">
+        <div class="pk-section-head">
+          <h2 class="pk-section-title">۱. بخش مشاوره و ارتباط مستقیم</h2>
+          <p class="pk-section-sub">برای طرح سوال، بررسی ایده یا دریافت برآورد زمان و هزینه پروژه، یکی از دو مسیر زیر را انتخاب کنید.</p>
+        </div>
+
+        <div class="pk-consult-grid">
+          <!-- کارت جیمیل -->
+          <article class="pk-glass-card">
+            <div class="pk-channel-top">
+              <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=PARSIKAIIR@GMAIL.COM&amp;su=%D9%85%D8%B4%D8%A7%D9%88%D8%B1%D9%87%20%D9%BE%D8%B1%D9%88%DA%98%D9%87%20Parsik%20AI" target="_blank" rel="noopener noreferrer" class="pk-channel-icon" aria-label="ارسال ایمیل به جیمیل Parsik AI">
+                <svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true">
+                  <path fill="#4caf50" d="M45,16.2l-5,2.75l-5,4.75L35,40h7c1.657,0,3-1.343,3-3V16.2z"/>
+                  <path fill="#1e88e5" d="M3,16.2l3.614,1.71L13,23.7V40H6c-1.657,0-3-1.343-3-3V16.2z"/>
+                  <polygon fill="#e53935" points="35,11.2 24,19.45 13,11.2 12,17 13,23.7 24,31.95 35,23.7 36,17"/>
+                  <path fill="#c62828" d="M3,12.298V16.2l10,7.5V11.2L9.876,8.859C9.132,8.301,8.228,8,7.298,8h0C4.924,8,3,9.924,3,12.298z"/>
+                  <path fill="#fbc02d" d="M45,12.298V16.2l-10,7.5V11.2l3.124-2.341C38.868,8.301,39.772,8,40.702,8h0C43.076,8,45,9.924,45,12.298z"/>
+                </svg>
+              </a>
+              <span class="pk-channel-badge gmail">پاسخ‌گویی از طریق جیمیل</span>
+            </div>
+            <h3>مشاوره از طریق جیمیل</h3>
+            <p>با کلیک روی لوگو یا دکمه زیر، پنجره ارسال پیام جیمیل شما مستقیم باز می‌شود و آدرس <strong>PARSIKAIIR@GMAIL.COM</strong> به‌صورت خودکار ثبت شده است؛ کافی است متن پیامتان را بنویسید و ارسال بزنید.</p>
+
+            <div class="pk-handle-box">
+              <span class="pk-handle-text">PARSIKAIIR@GMAIL.COM</span>
+              <button type="button" class="pk-copy-mini" id="pkCopyEmailBtn">کپی آدرس</button>
+            </div>
+
+            <div class="pk-card-actions">
+              <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=PARSIKAIIR@GMAIL.COM&amp;su=%D9%85%D8%B4%D8%A7%D9%88%D8%B1%D9%87%20%D9%BE%D8%B1%D9%88%DA%98%D9%87%20Parsik%20AI" target="_blank" rel="noopener noreferrer" class="pk-btn-primary">باز کردن جیمیل و ارسال پیام</a>
+              <a href="mailto:PARSIKAIIR@GMAIL.COM?subject=%D9%85%D8%B4%D8%A7%D9%88%D8%B1%D9%87%20%D9%BE%D8%B1%D9%88%DA%98%D9%87%20Parsik%20AI" class="pk-btn-secondary">اپلیکیشن ایمیل موبایل</a>
+            </div>
+          </article>
+
+          <!-- کارت تلگرام -->
+          <article class="pk-glass-card">
+            <div class="pk-channel-top">
+              <a href="https://t.me/PARSIKAI" target="_blank" rel="noopener noreferrer" class="pk-channel-icon" aria-label="ارتباط مستقیم در تلگرام Parsik AI">
+                <svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true">
+                  <circle cx="24" cy="24" r="21" fill="#29A9EB"/>
+                  <path fill="#FFFFFF" d="M34.2,14.6l-3.6,17.2c-0.3,1.2-1,1.5-2,0.9l-5.6-4.1l-2.7,2.6c-0.3,0.3-0.6,0.6-1.2,0.6l0.4-5.7l10.4-9.4c0.5-0.4-0.1-0.6-0.7-0.2l-12.9,8.1l-5.5-1.7c-1.2-0.4-1.2-1.2,0.3-1.8l21.6-8.3C33.6,12.4,34.5,13.1,34.2,14.6z"/>
+                </svg>
+              </a>
+              <span class="pk-channel-badge tg">گفتگوی سریع و مستقیم</span>
+            </div>
+            <h3>مشاوره مستقیم در تلگرام</h3>
+            <p>برای گفتگوی سریع‌تر، ارسال فایل نمونه یا هماهنگی فوری درباره پروژه وردپرس، تولید محتوای هوش مصنوعی و تدوین ویدیو، مستقیم وارد پی‌وی تلگرام شوید.</p>
+
+            <div class="pk-handle-box">
+              <span class="pk-handle-text">https://t.me/PARSIKAI</span>
+              <button type="button" class="pk-copy-mini" id="pkCopyTgBtn">کپی لینک</button>
+            </div>
+
+            <div class="pk-card-actions">
+              <a href="https://t.me/PARSIKAI" target="_blank" rel="noopener noreferrer" class="pk-btn-primary">ورود به پی‌وی تلگرام</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- فرم کوتاه آماده‌سازی پیام جیمیل -->
+        <div class="pk-composer-card">
+          <h3>آماده‌سازی سریع متن پیام مشاوره (اختیاری)</h3>
+          <p>موضوع پروژه را انتخاب کنید و توضیح کوتاهی بنویسید؛ با زدن هرکدام از دکمه‌های زیر، جیمیل یا تلگرام شما با متن آماده باز می‌شود.</p>
+          <div class="pk-topic-pills" id="pkTopicPills">
+            <button type="button" class="pk-topic-pill is-active" data-topic="طراحی سایت وردپرسی">طراحی سایت وردپرسی</button>
+            <button type="button" class="pk-topic-pill" data-topic="تولید ویدیو، صدا و تصویر با هوش مصنوعی">هوش مصنوعی (ویدیو و صدا)</button>
+            <button type="button" class="pk-topic-pill" data-topic="ادیت و تدوین ویدیو">ادیت و تدوین ویدیو</button>
+            <button type="button" class="pk-topic-pill" data-topic="طراحی گرافیک و خدمات تایپ">طراحی گرافیک و تایپ</button>
+          </div>
+          <textarea class="pk-textarea" id="pkConsultMessage" placeholder="سلام، درباره پروژه ... نیاز به مشاوره دارم."></textarea>
+          <div class="pk-card-actions">
+            <button type="button" class="pk-btn-primary" id="pkOpenGmailComposed">باز کردن در جیمیل با متن آماده</button>
+            <button type="button" class="pk-btn-secondary" id="pkOpenTgComposed">ارسال در تلگرام با متن آماده</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- بخش ۲: اخذ قرارداد آنلاین در کارلنسر و پارسکدرز -->
+    <section class="pk-section" id="contract">
+      <div class="pk-container">
+        <div class="pk-section-head">
+          <h2 class="pk-section-title">۲. بخش اخذ قرارداد آنلاین با پرداخت امن</h2>
+          <p class="pk-section-sub">پس از مشاوره و توافق بر سر جزئیات پروژه، برای اطمینان کامل طرفین می‌توانید قرارداد آنلاین را از طریق سیستم پرداخت امن کارلنسر یا پارسکدرز ثبت کنید.</p>
+        </div>
+
+        <div class="pk-escrow-banner">
+          <div class="pk-escrow-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <path d="M9 12l2 2 4-4"/>
+            </svg>
+          </div>
+          <p><strong>تضمین پرداخت امن:</strong> مبلغ پروژه در سایت فریلنسری نزد سیستم پرداخت امن نگهداری می‌شود و تنها پس از تحویل کامل و رضایت شما آزاد خواهد شد.</p>
+        </div>
+
+        <div class="pk-contract-grid">
+          <!-- کارت کارلنسر -->
+          <article class="pk-glass-card">
+            <div class="pk-channel-top">
+              <div class="pk-platform-logo-box">
+                <img src="assets/karlancer-logo.png" alt="لوگوی کارلنسر" />
+              </div>
+              <span class="pk-channel-badge">پرداخت امن کارلنسر</span>
+            </div>
+            <h3>ثبت قرارداد در کارلنسر</h3>
+            <p>وارد پروفایل رسمی من در سایت کارلنسر شوید و پروژه را به‌صورت امن و شفاف ثبت کنید.</p>
+            <div class="pk-instruction-box">
+              راهنما: پس از باز شدن پروفایل، روی دکمه «دعوت به همکاری» کلیک کنید.
+            </div>
+            <div class="pk-card-actions">
+              <a href="https://karlancer.com/profile/1599187" target="_blank" rel="noopener noreferrer" class="pk-btn-primary">ورود به پروفایل کارلنسر و دعوت به همکاری</a>
+            </div>
+          </article>
+
+          <!-- کارت پارسکدرز -->
+          <article class="pk-glass-card">
+            <div class="pk-channel-top">
+              <div class="pk-platform-logo-box">
+                <img src="assets/parscoders-logo.png" alt="لوگوی پارسکدرز" />
+              </div>
+              <span class="pk-channel-badge">پرداخت امن پارسکدرز</span>
+            </div>
+            <h3>ثبت قرارداد در پارسکدرز</h3>
+            <p>وارد پروفایل رسمی من در پارسکدرز شوید و از طریق سیستم پرداخت امن پروژه را تعریف کنید.</p>
+            <div class="pk-instruction-box">
+              راهنما: پس از باز شدن پروفایل، وارد بخش «دعوت به پروژه» شوید.
+            </div>
+            <div class="pk-card-actions">
+              <a href="https://pc0.ir/rsm/820066" target="_blank" rel="noopener noreferrer" class="pk-btn-primary">ورود به پروفایل پارسکدرز و دعوت به پروژه</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="pk-toast" id="pkToast" role="status" aria-live="polite"></div>
+</div>
+
+<script>
+  (function () {
+
+    const menuToggle = document.getElementById('pkMenuToggle');
+    const mainNav = document.getElementById('pkMainNav');
+    if (menuToggle && mainNav) {
+      function closeMobileMenu() {
+        menuToggle.classList.remove('is-open');
+        mainNav.classList.remove('is-open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      }
+      menuToggle.addEventListener('click', function (e) {
+        e.stopPropagation();
+        const isOpen = mainNav.classList.toggle('is-open');
+        menuToggle.classList.toggle('is-open', isOpen);
+        menuToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+      mainNav.addEventListener('click', function (e) {
+        if (e.target.closest('a')) closeMobileMenu();
+      });
+      document.addEventListener('click', function (e) {
+        if (!e.target.closest('.pk-topbar-inner')) closeMobileMenu();
+      });
+    }
+
+    const topbar = document.querySelector('.parsik-contact > header.pk-topbar');
+    if (topbar) {
+      function updateHeader() {
+        topbar.classList.toggle('is-scrolled', window.scrollY > 18);
+      }
+      window.addEventListener('scroll', updateHeader, { passive: true });
+      updateHeader();
+    }
+
+    const toast = document.getElementById('pkToast');
+    let toastTimer = null;
+
+    function showToast(msg) {
+      if (!toast) return;
+      toast.textContent = msg;
+      toast.classList.add('is-visible');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () {
+        toast.classList.remove('is-visible');
+      }, 2800);
+    }
+
+    function copyText(text, successMsg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () {
+          showToast(successMsg);
+        }).catch(function () {
+          fallbackCopy(text, successMsg);
+        });
+      } else {
+        fallbackCopy(text, successMsg);
+      }
+    }
+
+    function fallbackCopy(text, successMsg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch (err) {
+        showToast('کپی خودکار انجام نشد.');
+      }
+      document.body.removeChild(ta);
+    }
+
+    const copyEmailBtn = document.getElementById('pkCopyEmailBtn');
+    if (copyEmailBtn) {
+      copyEmailBtn.addEventListener('click', function () {
+        copyText('PARSIKAIIR@GMAIL.COM', 'آدرس جیمیل PARSIKAIIR@GMAIL.COM کپی شد.');
+      });
+    }
+
+    const copyTgBtn = document.getElementById('pkCopyTgBtn');
+    if (copyTgBtn) {
+      copyTgBtn.addEventListener('click', function () {
+        copyText('https://t.me/PARSIKAI', 'لینک تلگرام https://t.me/PARSIKAI کپی شد.');
+      });
+    }
+
+    // Topic selector + quick Gmail composer
+    let selectedTopic = 'طراحی سایت وردپرسی';
+    const topicPills = document.getElementById('pkTopicPills');
+    if (topicPills) {
+      topicPills.addEventListener('click', function (e) {
+        const btn = e.target.closest('.pk-topic-pill');
+        if (!btn) return;
+        topicPills.querySelectorAll('.pk-topic-pill').forEach(function (p) {
+          p.classList.remove('is-active');
+        });
+        btn.classList.add('is-active');
+        selectedTopic = btn.getAttribute('data-topic') || selectedTopic;
+      });
+    }
+
+    const composeBtn = document.getElementById('pkOpenGmailComposed');
+    const composeTgBtn = document.getElementById('pkOpenTgComposed');
+    const msgInput = document.getElementById('pkConsultMessage');
+
+    function buildPreparedMessage() {
+      const typed = msgInput && msgInput.value.trim();
+      if (typed) {
+        return 'موضوع: ' + selectedTopic + '\n' + typed;
+      }
+      return 'سلام، درباره پروژه ' + selectedTopic + ' نیاز به مشاوره دارم.';
+    }
+
+    if (composeBtn) {
+      composeBtn.addEventListener('click', function () {
+        const body = buildPreparedMessage();
+        const subject = 'مشاوره پروژه Parsik AI — ' + selectedTopic;
+        const gmailUrl =
+          'https://mail.google.com/mail/?view=cm&fs=1&to=PARSIKAIIR@GMAIL.COM' +
+          '&su=' + encodeURIComponent(subject) +
+          '&body=' + encodeURIComponent(body);
+        window.open(gmailUrl, '_blank', 'noopener,noreferrer');
+      });
+    }
+
+    if (composeTgBtn) {
+      composeTgBtn.addEventListener('click', function () {
+        const text = buildPreparedMessage();
+        const tgUrl = 'https://t.me/PARSIKAI?text=' + encodeURIComponent(text);
+        copyText(text, 'متن پیام آماده شد و تلگرام در حال باز شدن است.');
+        window.open(tgUrl, '_blank', 'noopener,noreferrer');
+      });
+    }
+
+  })();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "name": "شروع همکاری و راه‌های ارتباطی Parsik AI",
+  "description": "مشاوره مستقیم از طریق جیمیل و تلگرام و عقد قرارداد آنلاین با پرداخت امن در کارلنسر و پارسکدرز.",
+  "mainEntity": {
+    "@type": "Organization",
+    "name": "Parsik AI",
+    "email": "PARSIKAIIR@GMAIL.COM",
+    "sameAs": [
+      "https://t.me/PARSIKAI",
+      "https://karlancer.com/profile/1599187",
+      "https://pc0.ir/rsm/820066"
+    ]
+  }
+}
+</script>
+<!-- =========================================================
+     END: BLOCKSY CUSTOM HTML BLOCK — صفحه شروع همکاری و راه‌های ارتباطی Parsik AI
+     ========================================================= -->
+
+</body>
+</html>

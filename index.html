@@ -1,0 +1,1595 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parsik AI — طراحی سایت وردپرسی، هوش مصنوعی و تدوین ویدیو</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body style="margin:0;padding:0;background:#F3F7FD;">
+
+<!-- =========================================================
+     START: BLOCKSY CUSTOM HTML BLOCK (کد آماده برای بلوک HTML وردپرس)
+     این بخش را می‌توانید مستقیم داخل بلوک Custom HTML قالب Blocksy قرار دهید.
+     ========================================================= -->
+<style>
+  .parsik-home {
+    --pk-bg: #F5F7FB;
+    --pk-surface: #FFFFFF;
+    --pk-recessed: #EBF0F7;
+    --pk-ink: #0F172A;
+    --pk-ink-soft: #334155;
+    --pk-muted: #5B6B82;
+    --pk-accent: #1D4ED8;
+    --pk-accent-hover: #1E40AF;
+    --pk-accent-soft: #E8F0FE;
+    --pk-teal: #0F766E;
+    --pk-teal-soft: #E6F6F4;
+    --pk-border: rgba(15, 23, 42, 0.07);
+    --pk-specular: rgba(255, 255, 255, 0.92);
+    --pk-shadow-card:
+      0 1px 2px rgba(15, 23, 42, 0.04),
+      0 12px 28px -10px rgba(15, 23, 42, 0.09),
+      0 24px 48px -22px rgba(29, 78, 216, 0.08);
+    --pk-shadow-lift:
+      0 2px 4px rgba(15, 23, 42, 0.05),
+      0 20px 40px -14px rgba(15, 23, 42, 0.13),
+      0 32px 60px -24px rgba(29, 78, 216, 0.14);
+    --pk-shadow-inset:
+      inset 0 2px 5px rgba(15, 23, 42, 0.06),
+      inset 0 -1px 0 rgba(255, 255, 255, 0.85);
+    --pk-radius-lg: 24px;
+    --pk-radius-md: 16px;
+    --pk-radius-sm: 12px;
+    --pk-font-fa: 'Vazirmatn', system-ui, -apple-system, sans-serif;
+    --pk-font-en: 'Plus Jakarta Sans', 'Vazirmatn', sans-serif;
+
+    font-family: var(--pk-font-fa);
+    color: var(--pk-ink);
+    position: relative;
+    isolation: isolate;
+    background: transparent;
+    line-height: 1.85;
+    direction: rtl;
+    text-align: right;
+    box-sizing: border-box;
+    width: 100%;
+    padding-top: 84px;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .parsik-home *,
+  .parsik-home *::before,
+  .parsik-home *::after {
+    box-sizing: border-box;
+  }
+
+  .parsik-home a {
+    text-decoration: none;
+  }
+
+  .parsik-home button {
+    font-family: inherit;
+    cursor: pointer;
+  }
+
+  .parsik-home :focus-visible {
+    outline: 3px solid rgba(29, 78, 216, 0.45);
+    outline-offset: 3px;
+  }
+
+  /* Fixed Ambient Backdrop — stays fixed while glass cards glide over it on scroll */
+  .pk-fixed-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    overflow: hidden;
+    background: linear-gradient(160deg, #F4F8FF 0%, #EEF4FC 48%, #F3F2FE 100%);
+  }
+
+  .pk-fixed-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(37, 99, 235, 0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(37, 99, 235, 0.045) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: radial-gradient(ellipse 85% 75% at 50% 45%, #000 35%, transparent 100%);
+    -webkit-mask-image: radial-gradient(ellipse 85% 75% at 50% 45%, #000 35%, transparent 100%);
+  }
+
+  .pk-orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(58px);
+    opacity: 0.66;
+    will-change: transform;
+  }
+
+  .pk-orb-1 {
+    width: 460px;
+    height: 460px;
+    top: -90px;
+    left: -70px;
+    background: radial-gradient(circle, rgba(6, 182, 212, 0.48) 0%, rgba(37, 99, 235, 0.16) 55%, transparent 75%);
+    animation: pkOrbFloat1 15s ease-in-out infinite alternate;
+  }
+
+  .pk-orb-2 {
+    width: 500px;
+    height: 500px;
+    top: 22%;
+    right: -110px;
+    background: radial-gradient(circle, rgba(124, 58, 237, 0.40) 0%, rgba(37, 99, 235, 0.14) 55%, transparent 75%);
+    animation: pkOrbFloat2 18s ease-in-out infinite alternate;
+  }
+
+  .pk-orb-3 {
+    width: 440px;
+    height: 440px;
+    bottom: -100px;
+    left: 26%;
+    background: radial-gradient(circle, rgba(37, 99, 235, 0.38) 0%, rgba(20, 184, 166, 0.20) 55%, transparent 75%);
+    animation: pkOrbFloat3 16s ease-in-out infinite alternate;
+  }
+
+  @keyframes pkOrbFloat1 {
+    0%   { transform: translate3d(0, 0, 0) scale(1); }
+    50%  { transform: translate3d(90px, 65px, 0) scale(1.1); }
+    100% { transform: translate3d(40px, 120px, 0) scale(0.95); }
+  }
+
+  @keyframes pkOrbFloat2 {
+    0%   { transform: translate3d(0, 0, 0) scale(1); }
+    50%  { transform: translate3d(-110px, -55px, 0) scale(1.12); }
+    100% { transform: translate3d(-65px, 75px, 0) scale(0.94); }
+  }
+
+  @keyframes pkOrbFloat3 {
+    0%   { transform: translate3d(0, 0, 0) scale(1); }
+    50%  { transform: translate3d(-75px, -80px, 0) scale(1.08); }
+    100% { transform: translate3d(85px, -40px, 0) scale(0.96); }
+  }
+
+  .parsik-home > main {
+    position: relative;
+    z-index: 2;
+  }
+
+  .pk-container {
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 32px;
+  }
+
+  /* Sticky Top Brand Bar */
+  .parsik-home > header.pk-topbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    padding: 14px 0;
+    transition: padding 0.22s ease;
+  }
+
+  .parsik-home > header.pk-topbar.is-scrolled {
+    padding: 10px 0;
+  }
+
+  .pk-topbar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    background: rgba(255, 255, 255, 0.58);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--pk-border);
+    border-top: 1px solid var(--pk-specular);
+    border-radius: 18px;
+    padding: 10px 20px;
+    box-shadow: 0 8px 24px -14px rgba(15, 23, 42, 0.12);
+    transition: background-color 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  }
+
+  .pk-topbar.is-scrolled .pk-topbar-inner {
+    background: rgba(255, 255, 255, 0.78);
+    border-color: rgba(29, 78, 216, 0.14);
+    box-shadow:
+      0 14px 34px -12px rgba(15, 23, 42, 0.18),
+      0 2px 6px rgba(15, 23, 42, 0.05);
+  }
+
+  .pk-brand {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+  }
+
+  .pk-brand-logo {
+    height: 36px;
+    width: auto;
+    max-width: 190px;
+    display: block;
+    object-fit: contain;
+  }
+
+  .pk-nav {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .pk-nav-link {
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--pk-ink-soft);
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .pk-nav-link:hover,
+  .pk-nav-link.is-current {
+    background: rgba(29, 78, 216, 0.10);
+    color: var(--pk-accent);
+  }
+
+  /* Hero Section */
+  .pk-hero {
+    padding: 40px 0 72px;
+  }
+
+  .pk-hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+    gap: 48px;
+    align-items: center;
+  }
+
+  .pk-hero-title {
+    margin: 0 0 20px;
+    font-size: clamp(1.85rem, 3.3vw, 2.75rem);
+    font-weight: 900;
+    line-height: 1.32;
+    letter-spacing: -0.02em;
+    color: var(--pk-ink);
+  }
+
+  .pk-hero-desc {
+    margin: 0 0 30px;
+    font-size: 1.08rem;
+    color: var(--pk-muted);
+    max-width: 58ch;
+  }
+
+  .pk-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: center;
+  }
+
+  .parsik-home .pk-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 26px;
+    border-radius: 14px;
+    border: 1px solid rgba(29, 78, 216, 0.2);
+    background: linear-gradient(180deg, #2563EB 0%, #1D4ED8 100%);
+    color: #FFFFFF;
+    font-size: 0.98rem;
+    font-weight: 700;
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.35),
+      0 4px 0 #1E3A8A,
+      0 14px 26px -8px rgba(29, 78, 216, 0.42);
+    transition: transform 0.16s ease, box-shadow 0.16s ease;
+  }
+
+  .pk-btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.4),
+      0 6px 0 #1E3A8A,
+      0 20px 32px -10px rgba(29, 78, 216, 0.48);
+  }
+
+  .pk-btn-primary:active {
+    transform: translateY(2px);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.25),
+      0 2px 0 #1E3A8A,
+      0 8px 14px -6px rgba(29, 78, 216, 0.35);
+  }
+
+  .parsik-home .pk-btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 24px;
+    border-radius: 14px;
+    border: 1px solid var(--pk-border);
+    border-top: 1px solid var(--pk-specular);
+    background: linear-gradient(180deg, #FFFFFF 0%, #F4F7FC 100%);
+    color: var(--pk-ink);
+    font-size: 0.98rem;
+    font-weight: 700;
+    box-shadow:
+      0 4px 0 #DCE4F0,
+      0 12px 24px -10px rgba(15, 23, 42, 0.12);
+    transition: transform 0.16s ease, box-shadow 0.16s ease, color 0.16s ease;
+  }
+
+  .pk-btn-secondary:hover {
+    transform: translateY(-2px);
+    color: var(--pk-accent);
+    box-shadow:
+      0 6px 0 #D5DFEE,
+      0 18px 30px -12px rgba(15, 23, 42, 0.15);
+  }
+
+  .pk-btn-secondary:active {
+    transform: translateY(2px);
+    box-shadow:
+      0 2px 0 #DCE4F0,
+      0 6px 12px -6px rgba(15, 23, 42, 0.10);
+  }
+
+  /* Sculptural 3D Shuffling Studio Deck (Compact Interactive Hero Visual) */
+  .pk-stage-wrap {
+    perspective: 1200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px 6px 14px;
+  }
+
+  .pk-stage {
+    position: relative;
+    width: 100%;
+    max-width: 430px;
+    height: 304px;
+    transform-style: preserve-3d;
+    transform: rotateX(5deg) rotateY(-7deg);
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .pk-stage-floor {
+    position: absolute;
+    inset: 44px 14px -10px;
+    border-radius: 36px;
+    background: radial-gradient(ellipse at center, rgba(37, 99, 235, 0.18) 0%, rgba(124, 58, 237, 0.10) 42%, transparent 74%);
+    transform: translateZ(0px);
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  .pk-plane {
+    position: absolute;
+    left: 0;
+    right: 0;
+    border-radius: 20px;
+    background: linear-gradient(155deg, rgba(255, 255, 255, 0.82) 0%, rgba(244, 248, 255, 0.64) 100%);
+    backdrop-filter: blur(20px) saturate(165%);
+    -webkit-backdrop-filter: blur(20px) saturate(165%);
+    border: 1.5px solid rgba(255, 255, 255, 0.85);
+    border-top: 2px solid rgba(255, 255, 255, 0.98);
+    box-shadow:
+      0 12px 26px -12px rgba(15, 23, 42, 0.14),
+      0 3px 0 rgba(212, 222, 238, 0.72);
+    padding: 15px 18px;
+    cursor: pointer;
+    pointer-events: auto;
+    user-select: none;
+    transform-origin: center center;
+    transition:
+      top 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 0.36s cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 0.28s ease,
+      border-color 0.28s ease,
+      filter 0.28s ease;
+  }
+
+  .pk-plane-video {
+    background: linear-gradient(155deg, rgba(255, 255, 255, 0.84) 0%, rgba(235, 250, 247, 0.66) 100%);
+  }
+
+  .pk-plane-ai {
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.86) 0%, rgba(238, 240, 255, 0.68) 100%);
+  }
+
+  /* 3D Deck Slots: ALL positive translateZ so every peeking card is 100% clickable! */
+  .pk-plane[data-slot="0"] {
+    top: 0;
+    z-index: 10;
+    opacity: 0.84;
+    filter: saturate(0.86);
+    transform: translate3d(-10px, 0, 8px) rotateZ(-1.5deg) scale(0.94);
+  }
+
+  .pk-plane[data-slot="0"]:hover {
+    opacity: 0.98;
+    filter: none;
+    border-color: rgba(37, 99, 235, 0.42);
+    transform: translate3d(-10px, -10px, 16px) rotateZ(-0.7deg) scale(0.96);
+  }
+
+  .pk-plane[data-slot="1"] {
+    top: 58px;
+    z-index: 20;
+    opacity: 0.92;
+    filter: saturate(0.92);
+    transform: translate3d(10px, 0, 34px) rotateZ(1.1deg) scale(0.975);
+  }
+
+  .pk-plane[data-slot="1"]:hover {
+    opacity: 1;
+    filter: none;
+    border-color: rgba(37, 99, 235, 0.45);
+    transform: translate3d(10px, -10px, 44px) rotateZ(0.5deg) scale(0.99);
+  }
+
+  .pk-plane[data-slot="2"] {
+    top: 116px;
+    z-index: 30;
+    opacity: 1;
+    filter: none;
+    transform: translate3d(0, 0, 74px) rotateZ(0deg) scale(1.02);
+    border-color: rgba(37, 99, 235, 0.48);
+    box-shadow:
+      0 0 0 4px rgba(37, 99, 235, 0.10),
+      0 5px 0 rgba(37, 99, 235, 0.22),
+      0 26px 52px -14px rgba(29, 78, 216, 0.28),
+      0 12px 24px -10px rgba(15, 23, 42, 0.14);
+  }
+
+  .pk-plane-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+
+  .pk-plane-head-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .pk-plane-mini-icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, #E8F0FE 0%, #EDE9FE 100%);
+    color: var(--pk-accent);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    flex-shrink: 0;
+  }
+
+  .pk-plane-mini-icon.teal {
+    background: linear-gradient(135deg, #E6F6F4 0%, #DCFCE7 100%);
+    color: var(--pk-teal);
+  }
+
+  .pk-plane-mini-icon.ai {
+    background: linear-gradient(135deg, #06B6D4 0%, #2563EB 55%, #7C3AED 100%);
+    color: #FFFFFF;
+    box-shadow: 0 6px 14px -4px rgba(37, 99, 235, 0.45);
+  }
+
+  .pk-plane-tag {
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: var(--pk-accent);
+    background: var(--pk-accent-soft);
+    padding: 3px 9px;
+    border-radius: 8px;
+    white-space: nowrap;
+  }
+
+  .pk-plane-tag.teal {
+    color: var(--pk-teal);
+    background: var(--pk-teal-soft);
+  }
+
+  .pk-plane-tag.ai {
+    color: #5B21B6;
+    background: #F3E8FF;
+  }
+
+  .pk-plane-title {
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: 800;
+    color: var(--pk-ink);
+    line-height: 1.35;
+  }
+
+  .pk-plane-sub {
+    margin: 1px 0 0;
+    font-size: 0.76rem;
+    color: var(--pk-muted);
+    line-height: 1.4;
+  }
+
+  .pk-wp-wire {
+    display: grid;
+    grid-template-columns: 1.25fr 0.75fr;
+    gap: 10px;
+  }
+
+  .pk-wire-block {
+    border-radius: 12px;
+    background: var(--pk-recessed);
+    box-shadow: var(--pk-shadow-inset);
+    padding: 10px 12px;
+  }
+
+  .pk-wire-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+  }
+
+  .pk-dots {
+    display: flex;
+    gap: 5px;
+  }
+
+  .pk-dots span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+  }
+
+  .pk-dots span:first-child { background: #06B6D4; }
+  .pk-dots span:nth-child(2) { background: #2563EB; }
+  .pk-dots span:nth-child(3) { background: #7C3AED; }
+
+  .pk-wire-line {
+    height: 7px;
+    border-radius: 6px;
+    background: #CBD5E1;
+    margin-bottom: 7px;
+  }
+
+  .pk-wire-line.short {
+    width: 64%;
+    background: #94A3B8;
+  }
+
+  .pk-wire-line.accent {
+    width: 54%;
+    height: 8px;
+    background: linear-gradient(90deg, #06B6D4, #2563EB, #7C3AED);
+    opacity: 0.82;
+    margin-bottom: 0;
+  }
+
+  /* Video Timeline inside 3D Plane */
+  .pk-timeline {
+    position: relative;
+    background: var(--pk-recessed);
+    box-shadow: var(--pk-shadow-inset);
+    border-radius: 12px;
+    padding: 9px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .pk-ruler {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--pk-font-en);
+    font-size: 0.66rem;
+    font-weight: 700;
+    color: var(--pk-muted);
+    direction: ltr;
+  }
+
+  .pk-track {
+    position: relative;
+    display: flex;
+    gap: 6px;
+    align-items: center;
+  }
+
+  .pk-clip {
+    height: 20px;
+    border-radius: 7px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  }
+
+  .pk-clip-1 { flex: 1.35; background: linear-gradient(90deg, #1D4ED8, #3B82F6); }
+  .pk-clip-2 { flex: 1.05; background: linear-gradient(90deg, #0F766E, #14B8A6); }
+  .pk-clip-3 { flex: 0.85; background: linear-gradient(90deg, #6366F1, #8B5CF6); }
+
+  .pk-playhead {
+    position: absolute;
+    top: 6px;
+    bottom: 6px;
+    left: 44%;
+    width: 2px;
+    background: #0F172A;
+    border-radius: 2px;
+    pointer-events: none;
+  }
+
+  .pk-plane[data-slot="2"] .pk-playhead {
+    animation: pkPlayheadGlide 4.2s ease-in-out infinite alternate;
+  }
+
+  @keyframes pkPlayheadGlide {
+    0% { left: 22%; }
+    100% { left: 76%; }
+  }
+
+  .pk-playhead::before {
+    content: "";
+    position: absolute;
+    top: -3px;
+    left: -4px;
+    width: 10px;
+    height: 10px;
+    background: #2563EB;
+    transform: rotate(45deg);
+    border-radius: 2px;
+  }
+
+  /* AI Studio Plane Body */
+  .pk-ai-body {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: var(--pk-recessed);
+    box-shadow: var(--pk-shadow-inset);
+    border-radius: 12px;
+    padding: 10px 14px;
+  }
+
+  .pk-wave {
+    display: flex;
+    align-items: flex-end;
+    gap: 4px;
+    height: 30px;
+    flex-shrink: 0;
+  }
+
+  .pk-wave span {
+    width: 5px;
+    border-radius: 4px;
+    background: linear-gradient(180deg, #06B6D4 0%, #2563EB 55%, #7C3AED 100%);
+    transform-origin: bottom center;
+  }
+
+  .pk-wave span:nth-child(1) { height: 14px; }
+  .pk-wave span:nth-child(2) { height: 26px; }
+  .pk-wave span:nth-child(3) { height: 18px; }
+  .pk-wave span:nth-child(4) { height: 30px; }
+  .pk-wave span:nth-child(5) { height: 15px; }
+  .pk-wave span:nth-child(6) { height: 24px; }
+  .pk-wave span:nth-child(7) { height: 12px; }
+
+  .pk-plane[data-slot="2"] .pk-wave span {
+    animation: pkWavePulse 1.8s ease-in-out infinite alternate;
+  }
+
+  .pk-plane[data-slot="2"] .pk-wave span:nth-child(2) { animation-delay: 0.15s; }
+  .pk-plane[data-slot="2"] .pk-wave span:nth-child(3) { animation-delay: 0.3s; }
+  .pk-plane[data-slot="2"] .pk-wave span:nth-child(4) { animation-delay: 0.45s; }
+  .pk-plane[data-slot="2"] .pk-wave span:nth-child(5) { animation-delay: 0.2s; }
+  .pk-plane[data-slot="2"] .pk-wave span:nth-child(6) { animation-delay: 0.35s; }
+  .pk-plane[data-slot="2"] .pk-wave span:nth-child(7) { animation-delay: 0.5s; }
+
+  @keyframes pkWavePulse {
+    0% { transform: scaleY(0.65); }
+    100% { transform: scaleY(1.08); }
+  }
+
+  /* Section Headings */
+  .pk-section {
+    padding: 56px 0;
+  }
+
+  .pk-section-head {
+    margin-bottom: 34px;
+    max-width: 64ch;
+  }
+
+  .pk-section-title {
+    margin: 0 0 10px;
+    font-size: clamp(1.55rem, 2.8vw, 2.15rem);
+    font-weight: 900;
+    line-height: 1.35;
+    color: var(--pk-ink);
+  }
+
+  .pk-section-sub {
+    margin: 0;
+    font-size: 1rem;
+    color: var(--pk-muted);
+  }
+
+  /* Primary 3 Services Grid */
+  .pk-services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .pk-service-card {
+    background: linear-gradient(155deg, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.34) 100%);
+    backdrop-filter: blur(22px) saturate(180%);
+    -webkit-backdrop-filter: blur(22px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.78);
+    border-top: 1.5px solid rgba(255, 255, 255, 0.96);
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.9), var(--pk-shadow-card);
+    border-radius: var(--pk-radius-lg);
+    padding: 28px 26px;
+    box-shadow: var(--pk-shadow-card);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  }
+
+  .pk-service-card.is-highlighted {
+    border-color: rgba(29, 78, 216, 0.42);
+    transform: translateY(-4px);
+    box-shadow: var(--pk-shadow-lift);
+  }
+
+  .pk-icon-3d {
+    width: 54px;
+    height: 54px;
+    border-radius: 16px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 20px;
+    background: linear-gradient(145deg, #FFFFFF 0%, #E8F0FE 100%);
+    border: 1px solid rgba(29, 78, 216, 0.12);
+    box-shadow:
+      inset 0 2px 2px rgba(255, 255, 255, 0.9),
+      0 8px 16px -6px rgba(29, 78, 216, 0.22);
+    color: var(--pk-accent);
+  }
+
+  .pk-icon-3d.teal {
+    background: linear-gradient(145deg, #FFFFFF 0%, #E6F6F4 100%);
+    border-color: rgba(15, 118, 110, 0.14);
+    box-shadow:
+      inset 0 2px 2px rgba(255, 255, 255, 0.9),
+      0 8px 16px -6px rgba(15, 118, 110, 0.22);
+    color: var(--pk-teal);
+  }
+
+  .pk-service-card h3 {
+    margin: 0 0 10px;
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: var(--pk-ink);
+  }
+
+  .pk-service-card p {
+    margin: 0 0 20px;
+    font-size: 0.95rem;
+    color: var(--pk-muted);
+    flex-grow: 1;
+  }
+
+  .pk-service-list {
+    list-style: none;
+    margin: 0;
+    padding: 16px 0 0;
+    border-top: 1px solid var(--pk-border);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .pk-service-list li {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--pk-ink-soft);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .pk-service-list li::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--pk-accent);
+    flex-shrink: 0;
+  }
+
+  /* Secondary Services Recessed Strip */
+  .pk-extra-strip {
+    margin-top: 24px;
+    padding: 20px 24px;
+    border-radius: var(--pk-radius-md);
+    background: rgba(255, 255, 255, 0.44);
+    backdrop-filter: blur(16px) saturate(150%);
+    -webkit-backdrop-filter: blur(16px) saturate(150%);
+    border: 1px solid rgba(255, 255, 255, 0.72);
+    box-shadow: var(--pk-shadow-inset);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .pk-extra-label {
+    font-size: 0.95rem;
+    font-weight: 800;
+    color: var(--pk-ink);
+  }
+
+  .pk-extra-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .pk-extra-chip {
+    background: var(--pk-surface);
+    border: 1px solid var(--pk-border);
+    border-radius: 10px;
+    padding: 7px 14px;
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--pk-ink-soft);
+    box-shadow: 0 3px 8px -4px rgba(15, 23, 42, 0.12);
+  }
+
+  /* About + Skills Section */
+  .pk-about-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    gap: 32px;
+    align-items: stretch;
+  }
+
+  .pk-about-panel,
+  .pk-skills-panel {
+    background: linear-gradient(155deg, rgba(255, 255, 255, 0.60) 0%, rgba(255, 255, 255, 0.32) 100%);
+    backdrop-filter: blur(22px) saturate(180%);
+    -webkit-backdrop-filter: blur(22px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.78);
+    border-top: 1.5px solid rgba(255, 255, 255, 0.96);
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.9), var(--pk-shadow-card);
+    border-radius: var(--pk-radius-lg);
+    padding: 32px 30px;
+    box-shadow: var(--pk-shadow-card);
+  }
+
+  .pk-about-panel h2,
+  .pk-skills-panel h2 {
+    margin: 0 0 14px;
+    font-size: 1.45rem;
+    font-weight: 900;
+    color: var(--pk-ink);
+  }
+
+  .pk-about-panel p {
+    margin: 0 0 16px;
+    font-size: 0.98rem;
+    color: var(--pk-ink-soft);
+  }
+
+  .pk-about-panel p:last-child {
+    margin-bottom: 0;
+  }
+
+  .pk-skills-hint {
+    margin: 0 0 18px;
+    font-size: 0.88rem;
+    color: var(--pk-muted);
+  }
+
+  .pk-skills-tray {
+    background: var(--pk-recessed);
+    box-shadow: var(--pk-shadow-inset);
+    border-radius: var(--pk-radius-md);
+    padding: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .pk-skill-pill {
+    border: 1px solid var(--pk-border);
+    border-top: 1px solid var(--pk-specular);
+    background: linear-gradient(180deg, #FFFFFF 0%, #F7F9FD 100%);
+    color: var(--pk-ink);
+    border-radius: 12px;
+    padding: 9px 16px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    box-shadow:
+      0 3px 0 #D8E1EE,
+      0 6px 12px -6px rgba(15, 23, 42, 0.14);
+    transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .pk-skill-pill:hover {
+    transform: translateY(-2px);
+    color: var(--pk-accent);
+  }
+
+  .pk-skill-pill.is-active {
+    background: linear-gradient(180deg, #2563EB 0%, #1D4ED8 100%);
+    color: #FFFFFF;
+    border-color: rgba(29, 78, 216, 0.3);
+    box-shadow:
+      0 3px 0 #1E3A8A,
+      0 10px 18px -6px rgba(29, 78, 216, 0.4);
+  }
+
+  .pk-skill-detail {
+    margin-top: 16px;
+    padding: 14px 16px;
+    border-radius: 12px;
+    background: var(--pk-accent-soft);
+    color: var(--pk-ink);
+    font-size: 0.9rem;
+    font-weight: 600;
+    min-height: 54px;
+    display: flex;
+    align-items: center;
+  }
+
+  /* Bottom CTA Banner */
+  .pk-cta-section {
+    padding: 20px 0 72px;
+  }
+
+  .pk-cta-box {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.62) 0%, rgba(232, 240, 254, 0.38) 100%);
+    backdrop-filter: blur(24px) saturate(185%);
+    -webkit-backdrop-filter: blur(24px) saturate(185%);
+    border: 1px solid rgba(255, 255, 255, 0.84);
+    border-top: 1.5px solid var(--pk-specular);
+    border-radius: 28px;
+    padding: 36px 34px;
+    box-shadow: var(--pk-shadow-lift);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  .pk-cta-box h2 {
+    margin: 0 0 8px;
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: var(--pk-ink);
+  }
+
+  .pk-cta-box p {
+    margin: 0;
+    font-size: 0.98rem;
+    color: var(--pk-muted);
+    max-width: 54ch;
+  }
+
+  /* Toast Notification */
+  .pk-toast {
+    position: fixed;
+    bottom: 24px;
+    left: 24px;
+    background: var(--pk-ink);
+    color: #FFFFFF;
+    padding: 12px 18px;
+    border-radius: 12px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    box-shadow: 0 16px 32px -10px rgba(15, 23, 42, 0.35);
+    opacity: 0;
+    transform: translateY(12px);
+    pointer-events: none;
+    transition: opacity 0.22s ease, transform 0.22s ease;
+    z-index: 9999;
+  }
+
+  .pk-toast.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Responsive */
+  @media (max-width: 960px) {
+    .pk-hero-grid,
+    .pk-services-grid,
+    .pk-about-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .pk-stage {
+      transform: none;
+      max-width: 440px;
+      height: 296px;
+    }
+
+    .pk-hero {
+      padding: 24px 0 48px;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .pk-topbar-inner {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .pk-about-panel,
+    .pk-skills-panel,
+    .pk-cta-box {
+      padding: 24px 20px;
+    }
+  }
+
+
+  /* Mobile Hamburger Button & Frosted Glass Drawer */
+  .pk-menu-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    background: rgba(255, 255, 255, 0.85);
+    color: var(--pk-ink);
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+    padding: 0;
+    flex-shrink: 0;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+  }
+
+  .pk-menu-toggle span {
+    display: block;
+    width: 20px;
+    height: 2px;
+    border-radius: 2px;
+    background: currentColor;
+    transition: transform 0.22s ease, opacity 0.22s ease;
+  }
+
+  .pk-menu-toggle.is-open span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .pk-menu-toggle.is-open span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .pk-menu-toggle.is-open span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  @media (max-width: 720px) {
+    .pk-topbar-inner {
+      position: relative;
+      flex-direction: row !important;
+      align-items: center !important;
+      justify-content: space-between;
+      padding: 9px 14px;
+    }
+
+    .pk-brand-logo {
+      height: 30px;
+    }
+
+    .pk-menu-toggle {
+      display: inline-flex;
+    }
+
+    .pk-nav {
+      display: none;
+      position: absolute;
+      top: calc(100% + 10px);
+      left: 0;
+      right: 0;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 6px;
+      padding: 12px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(22px) saturate(180%);
+      -webkit-backdrop-filter: blur(22px) saturate(180%);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      box-shadow:
+        0 18px 40px -12px rgba(15, 23, 42, 0.22),
+        0 2px 6px rgba(15, 23, 42, 0.06);
+      z-index: 1001;
+    }
+
+    .pk-nav.is-open {
+      display: flex;
+    }
+
+    .pk-nav-link {
+      padding: 12px 16px;
+      border-radius: 12px;
+      font-size: 0.96rem;
+    }
+  }
+
+
+
+  /* Clean Persian Justify Alignment for Paragraph Body Copy */
+  .parsik-home .pk-hero-desc,
+  .parsik-home .pk-section-sub,
+  .parsik-home .pk-service-card p,
+  .parsik-home .pk-about-panel p,
+  .parsik-home .pk-skills-hint,
+  .parsik-home .pk-skill-detail,
+  .parsik-home .pk-cta-box p {
+    text-align: justify;
+    text-justify: inter-word;
+    text-align-last: right;
+  }
+
+  /* Mobile Performance Optimization: lighter blur & static orbs on small screens */
+  @media (max-width: 720px) {
+    .pk-orb {
+      animation: none !important;
+      filter: blur(42px);
+      opacity: 0.5;
+    }
+    .pk-service-card,
+    .pk-about-panel,
+    .pk-skills-panel,
+    .pk-cta-box,
+    .pk-pf-card,
+    .pk-detail-card,
+    .pk-glass-card,
+    .pk-composer-card,
+    .pk-step-pill,
+    .pk-plane {
+      backdrop-filter: blur(10px) saturate(140%);
+      -webkit-backdrop-filter: blur(10px) saturate(140%);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .parsik-home *,
+    .pk-stage {
+      transition: none !important;
+      animation: none !important;
+    }
+  }
+</style>
+
+<div class="parsik-home" id="parsik-top" dir="rtl">
+  <div class="pk-fixed-backdrop" aria-hidden="true">
+    <div class="pk-fixed-grid"></div>
+    <div class="pk-orb pk-orb-1"></div>
+    <div class="pk-orb pk-orb-2"></div>
+    <div class="pk-orb pk-orb-3"></div>
+  </div>
+  <header class="pk-topbar">
+    <div class="pk-container">
+      <div class="pk-topbar-inner">
+        <a href="#parsik-top" class="pk-brand" aria-label="Parsik AI">
+          <!-- در وردپرس می‌توانید در صورت تمایل آدرس تصویر لوگوی کتابخانه رسانه را اینجا جایگزین کنید -->
+          <img src="assets/parsik-logo.png" alt="Parsik AI" class="pk-brand-logo" />
+        </a>
+        <button type="button" class="pk-menu-toggle" id="pkMenuToggle" aria-label="باز و بسته کردن منو" aria-expanded="false" aria-controls="pkMainNav">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="pk-nav" id="pkMainNav" aria-label="منوی اصلی">
+          <a href="index.html" class="pk-nav-link is-current">صفحه اصلی</a>
+          <a href="portfolio.html" class="pk-nav-link">نمونه‌کارها</a>
+          <a href="contact.html" class="pk-nav-link">شروع همکاری</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="pk-hero">
+      <div class="pk-container">
+        <div class="pk-hero-grid">
+          <div>
+            <h1 class="pk-hero-title">طراحی سایت وردپرسی، تولید محتوای هوش مصنوعی و تدوین حرفه‌ای ویدیو</h1>
+            <p class="pk-hero-desc">
+              در <strong>Parsik AI</strong> با ترکیب تجربه چندساله در طراحی وب‌سایت‌های شرکتی و فروشگاهی، ابزارهای مدرن هوش مصنوعی و تدوین ویدیو، ایده‌های شما را به خروجی‌های دقیق، چشم‌نواز و آماده اجرا تبدیل می‌کنم.
+            </p>
+            <div class="pk-actions">
+              <a href="#services" class="pk-btn-primary">مشاهده خدمات اصلی</a>
+              <a href="#about" class="pk-btn-secondary">درباره Parsik AI</a>
+            </div>
+          </div>
+
+          <div class="pk-stage-wrap" aria-label="کارت‌های سه‌بعدی تعاملی سه حوزه اصلی Parsik AI">
+            <div class="pk-stage" id="pkStage">
+              <div class="pk-stage-floor"></div>
+
+              <div class="pk-plane pk-plane-wp" role="button" tabindex="0" data-layer="wp" data-slot="0" aria-pressed="false">
+                <div class="pk-plane-header">
+                  <div class="pk-plane-head-right">
+                    <span class="pk-plane-mini-icon" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="4" width="18" height="16" rx="3"/>
+                        <path d="M3 9h18"/>
+                      </svg>
+                    </span>
+                    <div>
+                      <p class="pk-plane-title">طراحی سایت وردپرسی</p>
+                      <p class="pk-plane-sub">شرکتی، فروشگاهی و شخصی‌سازی Blocksy</p>
+                    </div>
+                  </div>
+                  <span class="pk-plane-tag">وردپرس</span>
+                </div>
+                <div class="pk-wp-wire" aria-hidden="true">
+                  <div class="pk-wire-block">
+                    <div class="pk-wire-bar">
+                      <div class="pk-dots"><span></span><span></span><span></span></div>
+                    </div>
+                    <div class="pk-wire-line short"></div>
+                    <div class="pk-wire-line"></div>
+                    <div class="pk-wire-line accent"></div>
+                  </div>
+                  <div class="pk-wire-block">
+                    <div class="pk-wire-line"></div>
+                    <div class="pk-wire-line short"></div>
+                    <div class="pk-wire-line"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pk-plane pk-plane-video" role="button" tabindex="0" data-layer="video" data-slot="1" aria-pressed="false">
+                <div class="pk-plane-header">
+                  <div class="pk-plane-head-right">
+                    <span class="pk-plane-mini-icon teal" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="5" width="15" height="14" rx="2.5"/>
+                        <path d="M17 9l5-3v12l-5-3z"/>
+                      </svg>
+                    </span>
+                    <div>
+                      <p class="pk-plane-title">تدوین، ترنزیشن و افکت</p>
+                      <p class="pk-plane-sub">سبک‌های متنوع برای یوتیوب و اینستاگرام</p>
+                    </div>
+                  </div>
+                  <span class="pk-plane-tag teal">ادیت ویدیو</span>
+                </div>
+                <div class="pk-timeline" aria-hidden="true">
+                  <div class="pk-ruler"><span>00:00</span><span>00:15</span><span>00:30</span></div>
+                  <div class="pk-track">
+                    <span class="pk-clip pk-clip-1"></span>
+                    <span class="pk-clip pk-clip-2"></span>
+                    <span class="pk-clip pk-clip-3"></span>
+                  </div>
+                  <span class="pk-playhead"></span>
+                </div>
+              </div>
+
+              <div class="pk-plane pk-plane-ai" role="button" tabindex="0" data-layer="ai" data-slot="2" aria-pressed="true">
+                <div class="pk-plane-header">
+                  <div class="pk-plane-head-right">
+                    <span class="pk-plane-mini-icon ai" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/>
+                      </svg>
+                    </span>
+                    <div>
+                      <p class="pk-plane-title">تولید فیلم، صدا و تصویر با AI</p>
+                      <p class="pk-plane-sub">ویدیوهای داستانی، انیمیشن و صداگذاری طبیعی</p>
+                    </div>
+                  </div>
+                  <span class="pk-plane-tag ai">هوش مصنوعی</span>
+                </div>
+                <div class="pk-ai-body" aria-hidden="true">
+                  <div>
+                    <p class="pk-plane-title" style="font-size:0.82rem;">خروجی سینمایی و صدای طبیعی</p>
+                    <p class="pk-plane-sub" style="font-size:0.74rem;">تولید هم‌زمان تصویر، انیمیشن و نریشن</p>
+                  </div>
+                  <div class="pk-wave">
+                    <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pk-section" id="services">
+      <div class="pk-container">
+        <div class="pk-section-head">
+          <h2 class="pk-section-title">خدمات اصلی Parsik AI</h2>
+          <p class="pk-section-sub">سه حوزه تخصصی برای ساخت حضور آنلاین حرفه‌ای، تولید محتوای مدرن و جلب توجه مخاطبان شما.</p>
+        </div>
+
+        <div class="pk-services-grid">
+          <article class="pk-service-card" data-service="wp">
+            <div class="pk-icon-3d" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="16" rx="3"/>
+                <path d="M3 9h18"/>
+                <path d="M9 9v11"/>
+              </svg>
+            </div>
+            <h3>طراحی سایت وردپرسی</h3>
+            <p>طراحی و راه‌اندازی سایت‌های شرکتی و فروشگاهی با وردپرس و المنتور، همراه با شخصی‌سازی دقیق قالب‌ها متناسب با هویت برند شما.</p>
+            <ul class="pk-service-list">
+              <li>طراحی سایت شرکتی، شخصی و فروشگاهی</li>
+              <li>پیاده‌سازی با المنتور و قالب‌های سبک مانند Blocksy</li>
+              <li>شخصی‌سازی ظاهر، چیدمان و تجربه کاربری موبایل</li>
+            </ul>
+          </article>
+
+          <article class="pk-service-card" data-service="ai">
+            <div class="pk-icon-3d" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3v3"/>
+                <path d="M12 18v3"/>
+                <path d="M4.93 4.93l2.12 2.12"/>
+                <path d="M16.95 16.95l2.12 2.12"/>
+                <path d="M3 12h3"/>
+                <path d="M18 12h3"/>
+                <circle cx="12" cy="12" r="4"/>
+              </svg>
+            </div>
+            <h3>تولید فیلم، صدا و تصویر با هوش مصنوعی</h3>
+            <p>ساخت ویدیوهای جذاب داستانی، انیمیشن، تصاویر اختصاصی و صداگذاری طبیعی با جدیدترین ابزارهای هوش مصنوعی برای محتوای متمایز.</p>
+            <ul class="pk-service-list">
+              <li>تولید ویدیوهای داستانی و تبلیغاتی با AI</li>
+              <li>صداگذاری طبیعی و حرفه‌ای روی ویدیو</li>
+              <li>تولید تصویر، انیمیشن و بهینه‌سازی تولید محتوا</li>
+            </ul>
+          </article>
+
+          <article class="pk-service-card" data-service="video">
+            <div class="pk-icon-3d teal" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="5" width="15" height="14" rx="2.5"/>
+                <path d="M17 9l5-3v12l-5-3z"/>
+              </svg>
+            </div>
+            <h3>ادیت و تدوین حرفه‌ای ویدیو</h3>
+            <p>تدوین ویدیو برای یوتیوب، اینستاگرام و کمپین‌های تبلیغاتی در سبک‌های مختلف با ترنزیشن‌های روان، ریتم دقیق و افکت‌های حرفه‌ای.</p>
+            <ul class="pk-service-list">
+              <li>ادیت تخصصی ویدیوهای یوتیوب و ریلز اینستاگرام</li>
+              <li>اجرای ترنزیشن‌ها، افکت‌ها و سبک‌های متنوع تدوین</li>
+              <li>تدوین ویدیوهای تبلیغاتی و معرفی محصول</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="pk-extra-strip">
+          <span class="pk-extra-label">خدمات تکمیلی و اجرایی:</span>
+          <div class="pk-extra-items">
+            <span class="pk-extra-chip">تایپ فارسی و انگلیسی</span>
+            <span class="pk-extra-chip">تبدیل PDF و تصویر به Word</span>
+            <span class="pk-extra-chip">صفحه‌آرایی و ویرایش اسناد</span>
+            <span class="pk-extra-chip">طراحی کارت ویزیت و بنر</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pk-section" id="about">
+      <div class="pk-container">
+        <div class="pk-about-grid">
+          <div class="pk-about-panel">
+            <h2>درباره Parsik AI</h2>
+            <p>
+              متخصص هوش مصنوعی، طراحی سایت وردپرسی و خدمات ادیت و تایپ با چندین سال سابقه اجرایی هستم. هدف من ارائه خروجی‌هایی است که هم از نظر فنی دقیق باشند و هم از نظر بصری اعتماد مخاطب را جلب کنند.
+            </p>
+            <p>
+              از راه‌اندازی سایت‌های شرکتی و فروشگاهی با وردپرس و المنتور گرفته تا ادیت ویدیوهای یوتیوب و اینستاگرام، تولید ویدیوهای داستانی با صداگذاری طبیعی و انجام دقیق خدمات تایپ و صفحه‌آرایی، تمام مراحل کار با تمرکز بر کیفیت، نظم و رضایت کارفرما انجام می‌شود.
+            </p>
+          </div>
+
+          <div class="pk-skills-panel">
+            <h2>مهارت‌ها و ابزارها</h2>
+            <p class="pk-skills-hint">روی هر مهارت کلیک کنید تا ببینید در کدام بخش از خدمات شما به کار می‌آید.</p>
+            <div class="pk-skills-tray" id="pkSkillsTray">
+              <button type="button" class="pk-skill-pill is-active" data-target="ai" data-note="استفاده از ابزارهای روز هوش مصنوعی برای تولید ویدیو، تصویر، صدا و افزایش سرعت تولید محتوا.">هوش مصنوعی</button>
+              <button type="button" class="pk-skill-pill" data-target="wp" data-note="طراحی و پیاده‌سازی سایت‌های شرکتی، شخصی و فروشگاهی استاندارد و واکنش‌گرا.">طراحی سایت</button>
+              <button type="button" class="pk-skill-pill" data-target="wp" data-note="راه‌اندازی کامل وردپرس، المنتور و شخصی‌سازی قالب‌های مدرن مانند Blocksy.">وردپرس</button>
+              <button type="button" class="pk-skill-pill" data-target="video" data-note="ادیت ویدیو در سبک‌های مختلف همراه با ترنزیشن‌های روان، صداگذاری و افکت‌های هدفمند.">ادیتور ویدیو</button>
+              <button type="button" class="pk-skill-pill" data-target="video" data-note="تدوین حرفه‌ای با ریتم مناسب مخاطب برای نگهداشتن بیننده تا انتهای ویدیو.">تدوین</button>
+              <button type="button" class="pk-skill-pill" data-target="video" data-note="ساخت ویدیوهای تبلیغاتی کوتاه و تاثیرگذار برای معرفی خدمات و محصولات.">ویدیوهای تبلیغاتی</button>
+              <button type="button" class="pk-skill-pill" data-target="ai" data-note="ساخت انیمیشن و ویدیوهای داستانی خلاقانه با کمک ابزارهای هوش مصنوعی.">ساخت انیمیشن</button>
+              <button type="button" class="pk-skill-pill" data-target="video" data-note="ادیت اختصاصی ویدیوهای یوتیوب با کات‌های دقیق، زیرنویس و افکت‌های جذاب.">یوتیوب</button>
+              <button type="button" class="pk-skill-pill" data-target="video" data-note="تدوین ریلز و محتوای عمودی اینستاگرام متناسب با الگوریتم و نرخ تعامل.">اینستاگرام</button>
+              <button type="button" class="pk-skill-pill" data-target="extra" data-note="تایپ دقیق فارسی و انگلیسی، تبدیل PDF و تصویر به Word و صفحه‌آرایی حرفه‌ای اسناد.">تایپ</button>
+            </div>
+            <div class="pk-skill-detail" id="pkSkillDetail" role="status" aria-live="polite">
+              استفاده از ابزارهای روز هوش مصنوعی برای تولید ویدیو، تصویر، صدا و افزایش سرعت تولید محتوا.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pk-cta-section" id="next-step">
+      <div class="pk-container">
+        <div class="pk-cta-box">
+          <div>
+            <h2>آماده اجرای پروژه بعدی با Parsik AI هستید؟</h2>
+            <p>نمونه‌کارها را ببینید یا برای مشاوره اولیه و شروع همکاری آنلاین با پرداخت امن با من در ارتباط باشید.</p>
+          </div>
+          <div class="pk-actions">
+            <a href="contact.html" class="pk-btn-primary">شروع همکاری و مشاوره</a>
+            <a href="portfolio.html" class="pk-btn-secondary">مشاهده نمونه‌کارها</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+</div>
+
+<script>
+  (function () {
+
+    const menuToggle = document.getElementById('pkMenuToggle');
+    const mainNav = document.getElementById('pkMainNav');
+    if (menuToggle && mainNav) {
+      function closeMobileMenu() {
+        menuToggle.classList.remove('is-open');
+        mainNav.classList.remove('is-open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      }
+      menuToggle.addEventListener('click', function (e) {
+        e.stopPropagation();
+        const isOpen = mainNav.classList.toggle('is-open');
+        menuToggle.classList.toggle('is-open', isOpen);
+        menuToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+      mainNav.addEventListener('click', function (e) {
+        if (e.target.closest('a')) closeMobileMenu();
+      });
+      document.addEventListener('click', function (e) {
+        if (!e.target.closest('.pk-topbar-inner')) closeMobileMenu();
+      });
+    }
+
+    const topbar = document.querySelector('.parsik-home .pk-topbar');
+    if (topbar) {
+      function updateHeader() {
+        topbar.classList.toggle('is-scrolled', window.scrollY > 18);
+      }
+      window.addEventListener('scroll', updateHeader, { passive: true });
+      updateHeader();
+    }
+
+    const stage = document.getElementById('pkStage');
+    const planes = Array.prototype.slice.call(document.querySelectorAll('.parsik-home .pk-plane'));
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let deckOrder = ['wp', 'video', 'ai']; // index 0 = back, 1 = mid, 2 = front
+
+    function renderDeck() {
+      planes.forEach(function (plane) {
+        const key = plane.getAttribute('data-layer');
+        const slot = deckOrder.indexOf(key);
+        plane.setAttribute('data-slot', String(slot));
+        plane.setAttribute('aria-pressed', slot === 2 ? 'true' : 'false');
+      });
+      const activeKey = deckOrder[2];
+      document.querySelectorAll('.parsik-home .pk-service-card').forEach(function (card) {
+        card.classList.toggle('is-highlighted', card.getAttribute('data-service') === activeKey);
+      });
+    }
+
+    function bringToFront(layerKey) {
+      if (deckOrder[2] === layerKey) return;
+      deckOrder = deckOrder.filter(function (k) { return k !== layerKey; });
+      deckOrder.push(layerKey);
+      renderDeck();
+    }
+
+    if (stage) {
+      stage.addEventListener('click', function (e) {
+        const plane = e.target.closest('.pk-plane');
+        if (plane) {
+          bringToFront(plane.getAttribute('data-layer'));
+        }
+      });
+    }
+
+    planes.forEach(function (plane) {
+      plane.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          bringToFront(plane.getAttribute('data-layer'));
+        }
+      });
+    });
+
+    if (stage && !prefersReduced) {
+      const wrap = stage.parentElement;
+      wrap.addEventListener('mousemove', function (e) {
+        const rect = wrap.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        const rotY = (-8 + x * 12).toFixed(2);
+        const rotX = (6 - y * 10).toFixed(2);
+        stage.style.transform = 'rotateX(' + rotX + 'deg) rotateY(' + rotY + 'deg)';
+      });
+
+      wrap.addEventListener('mouseleave', function () {
+        stage.style.transform = 'rotateX(6deg) rotateY(-8deg)';
+      });
+    }
+
+    const tray = document.getElementById('pkSkillsTray');
+    const detail = document.getElementById('pkSkillDetail');
+    const serviceCards = document.querySelectorAll('.parsik-home .pk-service-card');
+
+    if (tray && detail) {
+      tray.addEventListener('click', function (e) {
+        const btn = e.target.closest('.pk-skill-pill');
+        if (!btn) return;
+
+        tray.querySelectorAll('.pk-skill-pill').forEach(function (pill) {
+          pill.classList.remove('is-active');
+        });
+        btn.classList.add('is-active');
+        detail.textContent = btn.getAttribute('data-note') || '';
+
+        const target = btn.getAttribute('data-target');
+        serviceCards.forEach(function (card) {
+          card.classList.toggle('is-highlighted', card.getAttribute('data-service') === target);
+        });
+      });
+    }
+
+  })();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Parsik AI",
+  "description": "خدمات تخصصی طراحی سایت وردپرسی و المنتور، تولید فیلم، صدا و تصویر با هوش مصنوعی، ادیت و تدوین ویدیو (یوتیوب و اینستاگرام) و خدمات طراحی گرافیک و تایپ.",
+  "email": "PARSIKAIIR@GMAIL.COM",
+  "sameAs": [
+    "https://t.me/PARSIKAI",
+    "https://karlancer.com/profile/1599187",
+    "https://pc0.ir/rsm/820066"
+  ],
+  "serviceType": [
+    "طراحی سایت وردپرسی",
+    "تولید فیلم، صدا و تصویر با هوش مصنوعی",
+    "ادیت و تدوین ویدیو",
+    "طراحی گرافیک و خدمات تایپ"
+  ]
+}
+</script>
+<!-- =========================================================
+     END: BLOCKSY CUSTOM HTML BLOCK
+     ========================================================= -->
+
+</body>
+</html>
